@@ -1,0 +1,10 @@
+.table-container {
+            margin: 20px auto;
+            max-width: 1200px;
+        }
+        .header {
+            background: rgba(47, 158, 80, 0.966);
+            color: white;
+            padding: 4px 0;
+            margin-bottom: 3px;
+        }
